@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Lentera
+Comment=Launcher game lokal yang ringan
+Exec=lentera
+Icon=lentera
+Categories=Game;
+Terminal=false
+StartupWMClass=lentera
